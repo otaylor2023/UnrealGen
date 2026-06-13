@@ -3,6 +3,12 @@
 # Stray upload/throughput test artifacts (large UE renders, not part of the pipeline)
 upload_speed_test/
 
+# Generated datasets / render outputs
+yolo_dataset/
+datasets/
+ue_renders/
+renders/
+
 # OS / editor cruft
 .DS_Store
 *.swp

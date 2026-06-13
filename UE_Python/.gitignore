@@ -1,0 +1,19 @@
+# Generated capture output (large; regenerate by running a capture).
+# A small sample run is committed for reference; ignore everything else.
+renders/run_*
+!renders/run_0124/
+
+# Local render output dir if symlinked/created here
+ue_renders/
+
+# Exported datasets
+yolo_dataset/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS cruft
+.DS_Store
