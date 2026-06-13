@@ -1,0 +1,22 @@
+# Virtual environment
+.venv/
+
+# Large datasets / inputs (kept out of git) -- but keep the dataset config
+dataset/*
+!dataset/dataset.yaml
+datasets/
+real_videos/
+
+# Training & inference outputs
+runs/
+logs/
+
+# Model weights (downloaded base + trained checkpoints)
+weights/
+*.pt
+
+# Caches
+*.cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

@@ -1,0 +1,14 @@
+# Repo-root ignores (UnrealGen). Per-part ignores live in each subfolder.
+
+# Stray upload/throughput test artifacts (large UE renders, not part of the pipeline)
+upload_speed_test/
+
+# OS / editor cruft
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc

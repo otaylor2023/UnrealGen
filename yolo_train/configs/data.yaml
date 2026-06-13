@@ -1,0 +1,22 @@
+# Dataset config for Ultralytics YOLO.
+# Fill this in once the dataset lands. `path` is the dataset root; train/val/test
+# are relative to it. Each split points at a folder of images; YOLO finds the
+# matching labels by swapping `/images/` -> `/labels/` in the path.
+#
+# Expected layout:
+#   datasets/my_dataset/
+#     images/train/  images/val/  images/test/
+#     labels/train/  labels/val/  labels/test/
+#
+# Label files are one .txt per image, each line: <class_id> <cx> <cy> <w> <h>
+# with coordinates normalized to [0, 1].
+
+path: ../datasets/my_dataset   # dataset root (relative to this file or absolute)
+train: images/train
+val: images/val
+test: images/test              # optional; remove if you have no test split
+
+# Class names, indexed from 0. Replace with the real classes from the dataset.
+names:
+  0: class_0
+  1: class_1

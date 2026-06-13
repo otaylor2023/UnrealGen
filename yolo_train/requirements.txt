@@ -1,0 +1,5 @@
+# Pinned to what was installed & verified on this A10G box (CUDA 13, driver 595.x).
+# torch/torchvision ship bundled CUDA wheels, so no system CUDA toolkit is needed.
+ultralytics==8.4.66
+torch==2.12.0
+torchvision==0.27.0

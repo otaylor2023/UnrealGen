@@ -1,0 +1,6 @@
+# 'path' (dataset root) is omitted on purpose: Ultralytics defaults it to this
+# YAML file's own directory, which is the dataset root. Keeps it portable.
+train: images/train
+val: images/val
+nc: 1
+names: [person]
